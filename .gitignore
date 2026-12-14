@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+work/
+out/
+*.mp3
+*.wav
+*.mp4
+*.mov
+*.m4a
+*.stress
+__pycache__/
+.venv/
+.DS_Store
